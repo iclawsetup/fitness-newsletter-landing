@@ -1,0 +1,396 @@
+:root {
+  --bg: #0f1115;
+  --panel: #171a21;
+  --panel-soft: rgba(255, 255, 255, 0.04);
+  --text: #f5f7fb;
+  --muted: #a7b0c0;
+  --line: rgba(255, 255, 255, 0.08);
+  --accent: #8df58a;
+  --accent-dark: #6add67;
+  --shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
+  --radius: 22px;
+  --max: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(141, 245, 138, 0.12), transparent 25%),
+    linear-gradient(180deg, #0c0f14 0%, #11151c 100%);
+  color: var(--text);
+}
+
+body, input, button {
+  font: inherit;
+}
+
+.page-shell {
+  width: min(calc(100% - 32px), var(--max));
+  margin: 0 auto;
+  padding-bottom: 64px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+}
+
+.brand,
+.topbar-link {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.topbar-link {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.hero,
+.features,
+.how-it-works,
+.testimonial,
+.pricing,
+.cta,
+.logo-strip {
+  background: var(--panel-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+}
+
+.hero {
+  padding: 28px 20px;
+  margin-top: 12px;
+}
+
+.eyebrow,
+.section-kicker,
+.pricing-label {
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(141, 245, 138, 0.12);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hero h1,
+.section-heading h2 {
+  margin: 16px 0 12px;
+  letter-spacing: -0.05em;
+  line-height: 0.98;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 9vw, 5.6rem);
+  max-width: 11ch;
+}
+
+.hero-copy,
+.section-heading p,
+.card p,
+.step p,
+.pricing li,
+.form-note,
+.logo-strip p,
+.testimonial-author,
+.topbar-link {
+  color: var(--muted);
+}
+
+.hero-copy {
+  margin: 0;
+  max-width: 36rem;
+  line-height: 1.65;
+  font-size: 1rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #081008;
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.hero-proof {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.hero-proof div,
+.card,
+.step,
+.pricing-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.hero-proof strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+
+.logo-strip,
+.features,
+.how-it-works,
+.testimonial,
+.pricing,
+.cta {
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.logo-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.logo-row span {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 52px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px dashed rgba(255, 255, 255, 0.14);
+  color: #dce2ef;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.8rem, 6vw, 3.2rem);
+}
+
+.card-grid,
+.steps {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.card-icon,
+.step-number {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: rgba(141, 245, 138, 0.14);
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.card h3,
+.step h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.card p,
+.step p,
+.pricing li,
+.section-heading p,
+.form-note,
+.logo-strip p {
+  line-height: 1.6;
+}
+
+.testimonial {
+  text-align: center;
+}
+
+.quote-mark {
+  color: var(--accent);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+blockquote {
+  margin: 0 auto 16px;
+  max-width: 34rem;
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  line-height: 1.35;
+  letter-spacing: -0.04em;
+}
+
+.pricing-card {
+  margin-top: 18px;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.amount {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.pricing-card ul {
+  margin: 0 0 18px;
+  padding-left: 18px;
+}
+
+.pricing-card li + li {
+  margin-top: 8px;
+}
+
+.center {
+  text-align: center;
+}
+
+.cta-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cta-form input {
+  width: 100%;
+  min-height: 54px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+}
+
+.cta-form input::placeholder {
+  color: #7f8797;
+}
+
+.form-note {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (min-width: 720px) {
+  .page-shell {
+    width: min(calc(100% - 48px), var(--max));
+  }
+
+  .hero,
+  .features,
+  .how-it-works,
+  .testimonial,
+  .pricing,
+  .cta,
+  .logo-strip {
+    padding: 28px;
+  }
+
+  .hero-actions,
+  .cta-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .hero-proof,
+  .card-grid,
+  .steps,
+  .logo-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pricing-card {
+    max-width: 420px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding: 40px;
+  }
+
+  .hero-copy {
+    font-size: 1.08rem;
+  }
+
+  .logo-row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
